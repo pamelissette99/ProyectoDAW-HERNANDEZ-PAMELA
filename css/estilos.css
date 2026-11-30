@@ -1,0 +1,84 @@
+:root{
+  --fondo:#f7f3fc; --texto:#241a33; --tarjeta:#ffffff;
+  --primario:#6a3fb5; --acento:#e8b4ff; --borde:#e0d4f0;
+}
+body.oscuro{
+  --fondo:#150f1f; --texto:#efe8f8; --tarjeta:#221833;
+  --primario:#b58cf0; --acento:#e8b4ff; --borde:#3a2a52;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,Helvetica,sans-serif;background:var(--fondo);color:var(--texto);line-height:1.6;transition:background .3s,color .3s}
+a{color:var(--primario)}
+.contenedor{width:90%;max-width:1000px;margin:0 auto}
+
+/* Menú fijo */
+header{position:sticky;top:0;z-index:10;background:var(--primario);box-shadow:0 2px 6px rgba(0,0,0,.2)}
+.barra{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+.logo{color:#fff;font-weight:bold;font-size:1.2rem;text-decoration:none}
+nav ul{list-style:none;display:flex;gap:20px;align-items:center}
+nav a{color:#fff;text-decoration:none;font-weight:bold}
+nav a:hover,nav a.activo{border-bottom:2px solid var(--acento)}
+.btn-icono{background:none;border:1px solid #fff;color:#fff;border-radius:6px;padding:4px 10px;cursor:pointer;font-size:1rem}
+#btn-menu{display:none}
+
+/* Hero */
+.hero{background:linear-gradient(135deg,#4a2a8a,#9b6ae0);color:#fff;text-align:center;padding:80px 0}
+.hero h1{font-size:2.4rem;margin-bottom:10px}
+.hero-img{display:block;width:100%;max-width:520px;height:auto;margin:16px auto;border-radius:12px;border:3px solid var(--acento);box-shadow:0 6px 18px rgba(0,0,0,.35)}
+.boton{display:inline-block;margin-top:18px;background:var(--acento);color:#241a33;padding:10px 22px;border:none;border-radius:6px;font-weight:bold;text-decoration:none;cursor:pointer;font-size:1rem}
+.boton:hover{opacity:.85}
+
+/* Secciones y tarjetas */
+section{padding:40px 0}
+h2{color:var(--primario);margin-bottom:16px}
+.rejilla{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+article{background:var(--tarjeta);border:1px solid var(--borde);border-radius:10px;padding:20px}
+article h3{margin-bottom:8px}
+.emoji{font-size:2.2rem}
+
+/* Acordeón */
+.acordeon-btn{width:100%;text-align:left;background:var(--tarjeta);color:var(--texto);border:1px solid var(--borde);padding:14px;font-size:1rem;font-weight:bold;cursor:pointer;margin-top:8px;border-radius:6px}
+.acordeon-btn:hover{border-color:var(--primario)}
+.acordeon-panel{display:none;padding:12px 14px;background:var(--tarjeta);border:1px solid var(--borde);border-top:none}
+.acordeon-panel.abierto{display:block}
+
+/* Slideshow */
+.slideshow{position:relative;max-width:700px;margin:0 auto;border-radius:10px;overflow:hidden}
+.diapositiva{display:none;height:300px;color:#fff;text-align:center;padding:60px 20px}
+.diapositiva.activa{display:block}
+.diapositiva .emoji{font-size:4rem}
+.diapositiva h3{margin:10px 0}
+.s1{background:linear-gradient(135deg,#4a2a8a,#9b6ae0)}
+.s2{background:linear-gradient(135deg,#6a3fb5,#e06ab0)}
+.s3{background:linear-gradient(135deg,#3b2a8a,#5aa0e0)}
+.s4{background:linear-gradient(135deg,#2a1a4a,#b58cf0)}
+.flecha{position:absolute;top:50%;transform:translateY(-50%);background:rgba(0,0,0,.45);color:#fff;border:none;font-size:1.6rem;padding:8px 14px;cursor:pointer}
+#anterior{left:0}#siguiente{right:0}
+.puntos{text-align:center;margin-top:10px}
+.punto{display:inline-block;width:12px;height:12px;margin:0 4px;border-radius:50%;background:var(--borde);cursor:pointer}
+.punto.activo{background:var(--primario)}
+
+/* Formulario */
+form{background:var(--tarjeta);border:1px solid var(--borde);border-radius:10px;padding:24px;max-width:560px}
+label{display:block;margin-top:14px;font-weight:bold}
+input,textarea{width:100%;padding:10px;margin-top:4px;border:1px solid var(--borde);border-radius:6px;font-family:inherit;font-size:1rem;background:var(--fondo);color:var(--texto)}
+input.error,textarea.error{border-color:#d32f2f}
+.msg-error{color:#d32f2f;font-size:.85rem;min-height:1.1em}
+#exito{display:none;margin-top:14px;padding:12px;background:#2e7d32;color:#fff;border-radius:6px}
+
+footer{background:var(--primario);color:#fff;text-align:center;padding:20px 0;margin-top:30px}
+
+/* Responsivo */
+@media (max-width:700px){
+  #btn-menu{display:block}
+  nav ul{display:none;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:var(--primario);padding:14px 5%;gap:12px}
+  nav ul.abierto{display:flex}
+  .hero h1{font-size:1.7rem}
+  .diapositiva{height:260px;padding:40px 14px}
+}
+
+/* Integrantes */
+.miembro{text-align:center}
+.inicial{width:64px;height:64px;margin:0 auto 10px;border-radius:50%;background:linear-gradient(135deg,#6a3fb5,#b58cf0);color:#fff;font-size:1.5rem;font-weight:bold;display:flex;align-items:center;justify-content:center}
+.rol{color:var(--primario);font-weight:bold;font-size:.9rem}
+.aviso{font-size:.85rem;opacity:.8;margin-top:6px}

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto | BTS Fan Site</title>
+  <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+<header>
+  <div class="contenedor barra">
+    <a class="logo" href="../index.html"> BTS Fan Site</a>
+    <nav>
+    <button class="btn-icono" id="btn-menu" aria-label="Abrir menú">&#9776;</button>
+      <ul id="menu">
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="musica.html">Música</a></li>
+        <li><a href="contacto.html" class="activo">Contacto</a></li>
+        <li><button class="btn-icono" id="btn-tema" aria-label="Cambiar tema"></button></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="contenedor">
+    <h1 style="color:var(--primario);margin-bottom:6px">Contacto</h1>
+    <p>¿Quieres recomendar una canción o dejar un comentario sobre BTS? Escríbenos.</p>
+    <form id="form-contacto" novalidate>
+      <label for="nombre">Nombre</label>
+      <input type="text" id="nombre" placeholder="Tu nombre">
+      <div class="msg-error" id="error-nombre"></div>
+
+      <label for="correo">Correo electrónico</label>
+      <input type="email" id="correo" placeholder="correo@ejemplo.com">
+      <div class="msg-error" id="error-correo"></div>
+
+      <label for="asunto">Asunto</label>
+      <input type="text" id="asunto" placeholder="Asunto del mensaje">
+      <div class="msg-error" id="error-asunto"></div>
+
+      <label for="mensaje">Mensaje</label>
+      <textarea id="mensaje" rows="5" placeholder="Escribe tu mensaje"></textarea>
+      <div class="msg-error" id="error-mensaje"></div>
+
+      <button type="submit" class="boton">Enviar</button>
+      <div id="exito"> ¡Mensaje enviado correctamente!</div>
+    </form>
+  </section>
+</main>
+
+<footer>
+  <p>&copy; 2026 Proyecto Primer Parcial – Desarrollo de Aplicaciones Web | PLHM</p>
+  <p class="aviso">Sitio hecho por una fan con fines académicos. No está afiliado a HYBE ni a BTS.</p>
+</footer>
+<script src="../js/script.js"></script>
+</body>
+</html>
